@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+@layer base {
+  :root {
+    --background: 60 20% 96%;
+    --foreground: 30 10% 13%;
+
+    --card: 60 25% 94%;
+    --card-foreground: 30 10% 13%;
+
+    --popover: 60 20% 96%;
+    --popover-foreground: 30 10% 13%;
+
+    --primary: 79 39% 31%;
+    --primary-foreground: 60 10% 98%;
+
+    --secondary: 79 30% 55%;
+    --secondary-foreground: 30 10% 13%;
+
+    --muted: 60 15% 90%;
+    --muted-foreground: 30 10% 40%;
+
+    --accent: 35 45% 60%;
+    --accent-foreground: 30 10% 13%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 60 10% 98%;
+
+    --border: 79 20% 75%;
+    --input: 79 20% 75%;
+    --ring: 79 39% 31%;
+
+    --radius: 0.75rem;
+
+    /* Custom olive palette */
+    --olive-dark: 79 40% 21%;
+    --olive-primary: 79 39% 31%;
+    --olive-light: 74 30% 55%;
+    --olive-paler: 68 30% 88%;
+    --olive-pale: 65 25% 95%;
+    --olive-accent: 35 45% 60%;
+    --table-alt: 68 35% 97%;
+
+    /* Sidebar */
+    --sidebar-background: 79 40% 21%;
+    --sidebar-foreground: 60 10% 96%;
+    --sidebar-primary: 79 39% 31%;
+    --sidebar-primary-foreground: 60 10% 98%;
+    --sidebar-accent: 79 35% 28%;
+    --sidebar-accent-foreground: 60 10% 96%;
+    --sidebar-border: 79 30% 30%;
+    --sidebar-ring: 79 39% 31%;
+  }
+
+  .dark {
+    --background: 79 40% 8%;
+    --foreground: 60 10% 96%;
+
+    --card: 79 35% 12%;
+    --card-foreground: 60 10% 96%;
+
+    --popover: 79 35% 12%;
+    --popover-foreground: 60 10% 96%;
+
+    --primary: 74 30% 55%;
+    --primary-foreground: 79 40% 8%;
+
+    --secondary: 79 30% 25%;
+    --secondary-foreground: 60 10% 96%;
+
+    --muted: 79 25% 18%;
+    --muted-foreground: 60 10% 70%;
+
+    --accent: 35 45% 50%;
+    --accent-foreground: 60 10% 96%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 60 10% 98%;
+
+    --border: 79 25% 25%;
+    --input: 79 25% 25%;
+    --ring: 74 30% 55%;
+
+    --olive-dark: 79 40% 15%;
+    --olive-primary: 74 30% 55%;
+    --olive-light: 74 25% 40%;
+    --olive-paler: 79 25% 25%;
+    --olive-pale: 79 30% 12%;
+    --olive-accent: 35 40% 45%;
+    --table-alt: 79 25% 15%;
+
+    --sidebar-background: 79 40% 6%;
+    --sidebar-foreground: 60 10% 96%;
+    --sidebar-primary: 74 30% 55%;
+    --sidebar-primary-foreground: 79 40% 8%;
+    --sidebar-accent: 79 35% 15%;
+    --sidebar-accent-foreground: 60 10% 96%;
+    --sidebar-border: 79 30% 20%;
+    --sidebar-ring: 74 30% 55%;
+  }
+}
+
+@layer base {
+
+  body {
+    font-family: 'Fraunces', serif !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+  font-family: "Fraunces", serif !important;
+  }
+}
+
+@layer utilities {
+
+  .font-body {
+  font-family: "Fraunces", serif !important;
+  }
+}
+
+body {
+  font-family: "Fraunces", serif !important;
+}
