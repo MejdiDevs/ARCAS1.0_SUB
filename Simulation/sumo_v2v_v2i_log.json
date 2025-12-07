@@ -1,0 +1,439 @@
+[
+  {
+    "type": "status_message",
+    "time": 0.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 0.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 0.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 50.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 12.5,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 50.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 12.4,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 50.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 13.8,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 100.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 10.8,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 100.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 12.7,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 100.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 13.4,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 150.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 13.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 150.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 7.5,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 150.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 12.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 200.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 10.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 200.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 200.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 13.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 250.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 4.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 250.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": true
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 250.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 12.6,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 300.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 10.1,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 300.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": true
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 300.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 13.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 350.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2V (LoRa)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 13.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 350.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": true
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 350.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 13.9,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 400.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 8.2,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 400.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": true
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 400.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 13.5,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 450.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 450.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": true
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 450.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 500.0,
+    "data": {
+      "sender": "vehA",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehA",
+        "speed": 13.7,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 500.0,
+    "data": {
+      "sender": "vehB",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehB",
+        "speed": 0.0,
+        "available": true
+      }
+    }
+  },
+  {
+    "type": "status_message",
+    "time": 500.0,
+    "data": {
+      "sender": "vehC",
+      "link_type": "V2I (5G infrastructure)",
+      "payload": {
+        "ID": "vehC",
+        "speed": 0.0,
+        "available": false
+      }
+    }
+  },
+  {
+    "type": "error",
+    "time": 530.0,
+    "data": {
+      "source": "simulationStep",
+      "error": "Connection already closed."
+    }
+  }
+]
